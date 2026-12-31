@@ -2,6 +2,8 @@
 
 Công cụ hỗ trợ **đa phiên Remote Desktop (RDP)** trực tiếp trên máy Windows 10/11 x64 (đặc biệt tối ưu cho **Windows 11 Home**) theo cơ chế **vá bộ nhớ an toàn (fail-safe in-memory patching)** thông qua `TermService` — không sửa đè tệp hệ thống `C:\Windows\System32\termsrv.dll` trên ổ cứng.
 
+> **Lý do tạo app:** Tôi tạo ra app này chỉ để treo máy **Bee Swarm Simulator** song song nhiều phiên trên cùng một máy mà không ảnh hưởng phiên làm việc chính.
+
 > **Bản quyền:** Proprietary — All Rights Reserved. Xem chi tiết tại [LICENSE](./LICENSE). Repository này **chỉ phát hành bản đã đóng gói và tài liệu hướng dẫn người dùng cuối**.
 
 ---
@@ -66,3 +68,4 @@ So sánh chuỗi `Hash` (không phân biệt chữ hoa/thường) trùng khớp 
 - [INSTALL-GUIDE.md](./INSTALL-GUIDE.md) — Hướng dẫn cài đặt, tạo tài khoản, Troubleshooting Playbook & gỡ cài đặt sạch trên máy thật.
 - [README-DEPLOY.txt](./README-DEPLOY.txt) — Bản hướng dẫn nhanh dạng văn bản thuần (UTF-8).
 - [LICENSE](./LICENSE) — Điều khoản bản quyền (Proprietary — All Rights Reserved).
+
